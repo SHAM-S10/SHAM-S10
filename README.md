@@ -46,12 +46,12 @@ public class ShamS {
         "Advanced UI/UX Design"
     };
 
-    String funFact = "I design posters, edit photos & build IoT systems 🛠️";
+    String funFact = "Merging clean code with creative design & smart Embedded Systems ⚡";
 
     String motto() {
-        return "Eager to learn. Ready to build. Born to create.";
+    return "Code with purpose. Design with clarity. Build for impact.";
     }
-}
+    }
 
 <br clear="right"/>
 
