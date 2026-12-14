@@ -117,11 +117,11 @@ public class ShamS {
 
 ---
 
-## 📈 Activity Graph
+## 📈 GitHub Contribution Overview
 
 <div align="center">
 
-[![Sham's Activity Graph](https://github-readme-activity-graph-ashutosh00710.vercel.app/graph?username=SHAM-S10&theme=tokyo-night&hide_border=true)](https://github.com/SHAM-S10)
+[![Sham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHAM-S10&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/SHAM-S10)
 
 </div>
 
