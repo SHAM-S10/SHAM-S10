@@ -28,31 +28,32 @@
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```ansi
-public class ShamS {
+[1;35mpublic class[0m [1;33mShamS[0m {
 
-    String name     = "Sham S";
-    String location = "Thottiyam, Trichy, Tamil Nadu 🇮🇳";
-    String degree   = "B.Tech — Information Technology (2023-2027)";
-    String college  = "Kongunadu College of Engineering & Technology";
+    [0;36mString[0m name     = [0;32m"Sham S"[0m;
+    [0;36mString[0m location = [0;32m"Thottiyam, Trichy, Tamil Nadu 🇮🇳"[0m;
+    [0;36mString[0m degree   = [0;32m"B.Tech — Information Technology (2023-2027)"[0m;
+    [0;36mString[0m college  = [0;32m"Kongunadu College of Engineering & Technology"[0m;
 
-    String[] stack = {
-        "Java", "Python", "JavaScript",
-        "HTML", "CSS", "MySQL", "MongoDB", "Figma"
+    [0;36mString[][0m stack = {
+        [0;33m"Java"[0m, [0;33m"Python"[0m, [0;33m"JavaScript"[0m,
+        [0;33m"HTML"[0m, [0;33m"CSS"[0m, [0;33m"MySQL"[0m, [0;33m"MongoDB"[0m, [0;33m"Figma"[0m
     };
 
-    String[] currentlyLearning = {
-        "Full Stack Web Development",
-        "IoT Systems & Embedded Tech",
-        "AI Tools & Automation",
-        "Advanced UI/UX Design"
+    [0;36mString[][0m currentlyLearning = {
+        [0;34m"Full Stack Web Development"[0m,
+        [0;34m"IoT Systems & Embedded Tech"[0m,
+        [0;34m"AI Tools & Automation"[0m,
+        [0;34m"Advanced UI/UX Design"[0m
     };
 
-    String funFact = "Merging clean code with creative design & smart Embedded Systems ⚡";
+    [0;36mString[0m funFact = [0;35m"Merging clean code with creative design & smart Embedded Systems ⚡"[0m;
 
-    String motto() {
-        return "Code with purpose. Design with clarity. Build for impact.";
+    [0;36mString[0m [1;33mmotto()[0m {
+        [1;31mreturn[0m [0;32m"Code with purpose. Design with clarity. Build for impact."[0m;
     }
 }
+
 ```
 
 <br clear="right"/>
