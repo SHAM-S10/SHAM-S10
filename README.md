@@ -121,7 +121,7 @@ public class ShamS {
 
 <div align="center">
 
-[![Sham's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SHAM-S10&theme=tokyo-night&hide_border=true)](https://github.com/SHAM-S10)
+[![Sham's Activity Graph](https://github-readme-activity-graph-ashutosh00710.vercel.app/graph?username=SHAM-S10&theme=tokyo-night&hide_border=true)](https://github.com/SHAM-S10)
 
 </div>
 
