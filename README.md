@@ -27,11 +27,12 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-    public class ShamS {
+  ```java
+public class ShamS {
 
     String name     = "Sham S";
     String location = "Thottiyam, Trichy, Tamil Nadu 🇮🇳";
-    String degree   = "B.Tech — Information Technology (2023–2027)";
+    String degree   = "B.Tech — Information Technology (2023-2027)";
     String college  = "Kongunadu College of Engineering & Technology";
 
     String[] stack = {
@@ -49,9 +50,10 @@
     String funFact = "Merging clean code with creative design & smart Embedded Systems ⚡";
 
     String motto() {
-    return "Code with purpose. Design with clarity. Build for impact.";
+        return "Code with purpose. Design with clarity. Build for impact.";
     }
-    }
+}
+```
 
 <br clear="right"/>
 
