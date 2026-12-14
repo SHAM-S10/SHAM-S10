@@ -131,7 +131,7 @@ public class ShamS {
 
 <div align="center">
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=SHAM-S10&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/SHAM-S10)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SHAM-S10&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/SHAM-S10)
 
 </div>
 
