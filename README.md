@@ -205,11 +205,11 @@ public class ShamS {
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 In Progress
 
 ```
 🌐 Web Development     → HTML · CSS · JavaScript · MongoDB
-⚙️  IoT & Hardware      → Sensor Integration · Real-time Data · Embedded Systems
+⚙️  IoT & Hardware      → Real-time Data · Embedded Systems
 🤖 AI & Automation     → AI Tools · Recommendation Systems · Data-Driven Apps
 🎨 Advanced Design     → UI/UX Principles · Figma Prototyping · Adobe Suite
 ☕ Core Programming    → Java (OOP · DSA · Problem Solving)
