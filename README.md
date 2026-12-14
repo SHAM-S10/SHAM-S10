@@ -113,21 +113,11 @@
 
 ---
 
-## 🔥 Streak Stats
+## 🔥Sham's GitHub Stats
 
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=SHAM-S10&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 GitHub Contribution Overview
-
-<div align="center">
-
-[![Sham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHAM-S10&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/SHAM-S10)
 
 </div>
 
