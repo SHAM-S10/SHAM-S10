@@ -173,13 +173,15 @@ public class ShamS {
 
 | 🏅 | Achievement | Details |
 |:--:|:------------|:--------|
-| 📜 | **IoT Certification** | NPTEL — 2025 |
+| ☕ | **Java Full Stack Development** | Wipro TalentNext — July to Oct 2026 |
 | 🌐 | **Front End Web Development** | Infosys Springboard — May 2025 |
 | 🍃 | **MongoDB Basics for Students** | MongoDB University — July 2025 |
-| 🚗 | **Stellantis Automotive Software Workshop (IBM)** | NIT Trichy — March 2025 |
+| 🤖 | **Team Essentials for Designing AI Solutions** | IBM SkillsBuild — Dec 2026 |
+| 🎯 | **User Experience Design Fundamentals** | IBM SkillsBuild — Dec 2026 |
+| 🌱 | **Fundamentals of Sustainability and Technology** | IBM SkillsBuild — Dec 2026 |
+| 📜 | **IoT Certification** | NPTEL — 2025 |
 | 🎨 | **Learning the Basics of Design** | KNCET — March 2025 |
 | ⚡ | **IEEE Membership** | Institute of Electrical and Electronics Engineers |
-
 
 </div>
 
