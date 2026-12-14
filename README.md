@@ -27,7 +27,7 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-  ```java
+ ```yaml
 public class ShamS {
 
     String name     = "Sham S";
