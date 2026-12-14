@@ -133,16 +133,6 @@
 
 ---
 
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SHAM-S10&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/SHAM-S10)
-
-</div>
-
----
-
 ## 💼 Internship Experience
 
 <details>
