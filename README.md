@@ -27,17 +27,16 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-```java
 public class ShamS {
 
-    String name        = "Sham S";
-    String location    = "Thottiyam, Trichy, Tamil Nadu 🇮🇳";
-    String degree      = "B.Tech - Information Technology (2023-2027)";
-    String college     = "Kongunadu College of Engineering & Technology";
+    String name     = "Sham S";
+    String location = "Thottiyam, Trichy, Tamil Nadu 🇮🇳";
+    String degree   = "B.Tech — Information Technology (2023–2027)";
+    String college  = "Kongunadu College of Engineering & Technology";
 
     String[] stack = {
-        "Java", "Python", "JavaScript", "HTML", "CSS", 
-        "MySQL", "MongoDB", "Figma"
+        "Java", "Python", "JavaScript",
+        "HTML", "CSS", "MySQL", "MongoDB", "Figma"
     };
 
     String[] currentlyLearning = {
@@ -50,10 +49,9 @@ public class ShamS {
     String funFact = "I design posters, edit photos & build IoT systems 🛠️";
 
     String motto() {
-        return "\"Eager to learn. Ready to build. Born to create.\"";
+        return "Eager to learn. Ready to build. Born to create.";
     }
 }
-```
 
 <br clear="right"/>
 
