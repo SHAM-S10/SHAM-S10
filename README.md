@@ -179,7 +179,7 @@ public class ShamS {
 | 🚗 | **Stellantis Automotive Software Workshop (IBM)** | NIT Trichy — March 2025 |
 | 🎨 | **Learning the Basics of Design** | KNCET — March 2025 |
 | ⚡ | **IEEE Membership** | Institute of Electrical and Electronics Engineers |
-| 🎤 | **Paper Presentations & Technical Workshops** | Active participant in multiple college-level events |
+
 
 </div>
 
