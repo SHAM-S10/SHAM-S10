@@ -193,7 +193,6 @@ public class ShamS {
 |:-------|:-----------|:----:|:-----:|
 | 🎓 B.Tech — Information Technology | Kongunadu College of Engineering & Technology, Trichy | 2023 – 2027 | Pursuing |
 | 📘 Senior Secondary (XII) | Government Higher Secondary School, Elupatti, Trichy | 2022 – 2023 | 64.4% |
-| 📗 Secondary (X) | Government Higher Secondary School, Elupatti, Trichy | 2020 – 2021 | All Pass |
 
 </div>
 
