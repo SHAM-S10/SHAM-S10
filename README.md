@@ -28,7 +28,7 @@
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```ansi
-[1;35mpublic class[0m [1;33mShamS[0m {
+[1;35mpublic class[0m [1;33mSham S[0m {
 
     [0;36mString[0m name     = [0;32m"Sham S"[0m;
     [0;36mString[0m location = [0;32m"Thottiyam, Trichy, Tamil Nadu 🇮🇳"[0m;
