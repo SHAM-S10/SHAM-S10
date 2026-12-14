@@ -36,8 +36,8 @@ public class ShamS {
     String college     = "Kongunadu College of Engineering & Technology";
 
     String[] stack = {
-        "Java", "HTML", "CSS",
-        "IoT", "MongoDB", "Figma"
+        "Java", "HTML", "CSS", "javaScript",
+         "MongoDB", "Figma"
     };
 
     String[] currentlyLearning = {
